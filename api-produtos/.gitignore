@@ -1,4 +1,4 @@
-# Default ignored files
+git ls-files | Select-String "application.properties"# Default ignored files
 /shelf/
 /workspace.xml
 
